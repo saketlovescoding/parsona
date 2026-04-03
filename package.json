@@ -1,0 +1,29 @@
+{
+  "name": "parsona",
+  "version": "1.0.0",
+  "description": "Your Ai digital diary",
+  "homepage": "https://github.com/saketlovescoding/parsona#readme",
+  "bugs": {
+    "url": "https://github.com/saketlovescoding/parsona/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saketlovescoding/parsona.git"
+  },
+  "license": "ISC",
+  "author": "saket",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"console.log('No tests specified yet')\"",
+    "format": "prettier --write \"src/**/*.{ts, tsx, js,jsx,css,html}\"",
+    "lint": "eslint"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.1.0",
+    "eslint-config-prettier": "^10.1.8",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1"
+  }
+}
